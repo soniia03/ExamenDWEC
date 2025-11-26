@@ -26,6 +26,7 @@ import {
   createApplication,
   disableDebugTools,
   enableDebugTools,
+  getDOM,
   platformBrowser,
   provideClientHydration,
   provideProtractorTestingSupport,
@@ -34,10 +35,8 @@ import {
   withI18nSupport,
   withIncrementalHydration,
   withNoHttpTransferCache
-} from "./chunk-OJQJDDCR.js";
-import {
-  getDOM
-} from "./chunk-CMEISML6.js";
+} from "./chunk-277KHLBD.js";
+import "./chunk-SOREUQ3E.js";
 import "./chunk-4IZTRFUB.js";
 export {
   BrowserModule,
